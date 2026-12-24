@@ -16,11 +16,18 @@ This repository is in pre-alpha development. The README and architecture guide d
 
 ## Installation
 
-The package is published independently and targets Python 3.11 through 3.14. Installation instructions will be finalized with the first published pre-release. Until then, use an editable checkout in a local Orbit workspace.
+The package is not currently published to PyPI and targets Python 3.11 through 3.14. From the Orbit
+workspace root, install the local projects in editable mode:
+
+```bash
+python -m pip install -e ./orbit-ai -e ./orbit-ai-mcp
+```
 
 ## Development
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) before making changes. Use deterministic local tests by default. Provider calls, model downloads, paid APIs, and external services must remain opt-in.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) and the [development guide](docs/development.md) before
+making changes. Use deterministic local tests by default. Provider calls, model downloads, paid
+APIs, and external services must remain opt-in.
 
 ## Security and license
 
