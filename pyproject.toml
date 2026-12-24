@@ -25,9 +25,9 @@ dependencies = [
 ]
 
 [project.urls]
-Source = "https://github.com/pranavmanglik/orbit-ai-mcp"
-Issues = "https://github.com/pranavmanglik/orbit-ai-mcp/issues"
-Documentation = "https://github.com/pranavmanglik/orbit-ai-mcp/tree/main/docs"
+Source = "https://github.com/orbit-projects/orbit-ai-mcp"
+Issues = "https://github.com/orbit-projects/orbit-ai-mcp/issues"
+Documentation = "https://github.com/orbit-projects/orbit-ai-mcp/tree/main/docs"
 
 [project.optional-dependencies]
 dev = [
