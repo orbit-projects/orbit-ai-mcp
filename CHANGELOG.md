@@ -6,6 +6,8 @@ All notable changes to `orbit-ai-mcp` are documented here.
 
 ### Added
 
+- Added development and release guidance for the pre-alpha MCP integration boundary.
+- Clarified local workspace installation and current PyPI status.
 - Established the initial repository boundary and development policy.
 
 ### Changed
