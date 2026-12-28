@@ -6,6 +6,9 @@ All notable changes to `orbit-ai-mcp` are documented here.
 
 ### Changed
 
+- Clarified that no MCP functionality is implemented and removed unused runtime dependencies and
+  the matching CI checkout.
+
 - Point package metadata source, issue, and documentation links to the Orbit Projects repository.
 
 ### Added

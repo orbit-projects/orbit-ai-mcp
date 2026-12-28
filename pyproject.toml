@@ -19,10 +19,7 @@ classifiers = [
   "Programming Language :: Python :: 3.13",
   "Programming Language :: Python :: 3.14",
 ]
-dependencies = [
-  "pydantic>=2.9,<3",
-  "orbit-ai>=0.1.0a1,<0.2",
-]
+dependencies = []
 
 [project.urls]
 Source = "https://github.com/orbit-projects/orbit-ai-mcp"
