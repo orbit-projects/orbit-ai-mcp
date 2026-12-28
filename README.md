@@ -1,26 +1,30 @@
 # Orbit AI MCP
 
-Model Context Protocol client and server integrations for Orbit AI.
+Orbit AI MCP is an unimplemented pre-alpha package scaffold.
 
 ## Scope
 
-Provide MCP client and server boundaries, tool/resource/prompt interactions, transport adapters, authentication hooks, and compatibility policy.
+The intended responsibility is integration between Orbit AI and Model Context Protocol (MCP) peers.
+The current package does not implement an MCP client, server, transport, protocol model, or tool,
+resource, and prompt interaction. Applications must use another MCP implementation until this
+repository adds and documents a supported adapter.
 
 ## Architecture
 
-See [the architecture guide](docs/architecture.md) for ownership, contracts, security boundaries, and planned integration points. This package follows Orbit's plugin-first design: contracts stay provider-neutral, optional implementations remain replaceable, and provider credentials are never embedded in source or examples.
+See [the architecture guide](docs/architecture.md) for the current boundary and deferred work.
 
 ## Status
 
-This repository is in pre-alpha development. The README and architecture guide define the intended boundary; they do not claim that every listed capability is implemented. Release notes and tests identify the behavior that is available in each version.
+This repository is in pre-alpha development. Its only runtime export is `__version__`; it has no
+MCP behavior to integrate. The package should not be selected as an MCP client or server.
 
 ## Installation
 
-The package is not currently published to PyPI and targets Python 3.11 through 3.14. From the Orbit
-workspace root, install the local projects in editable mode:
+The package is not currently published to PyPI and targets Python 3.11 through 3.14. To work on its
+scaffold, install its development extra from the Orbit workspace root:
 
 ```bash
-python -m pip install -e ./orbit-ai -e ./orbit-ai-mcp
+python -m pip install -e './orbit-ai-mcp[dev]'
 ```
 
 ## Development
