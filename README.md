@@ -20,11 +20,11 @@ MCP behavior to integrate. The package should not be selected as an MCP client o
 
 ## Installation
 
-The package is not currently published to PyPI and targets Python 3.11 through 3.14. To work on its
-scaffold, install its development extra from the Orbit workspace root:
+The development environment supports Python 3.11 through 3.14. This repository has no MCP runtime
+to install. To work on the scaffold, install its development extra from this repository:
 
 ```bash
-python -m pip install -e './orbit-ai-mcp[dev]'
+python -m pip install -e '.[dev]'
 ```
 
 ## Development

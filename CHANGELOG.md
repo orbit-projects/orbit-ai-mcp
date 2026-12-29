@@ -6,6 +6,7 @@ All notable changes to `orbit-ai-mcp` are documented here.
 
 ### Changed
 
+- Remove workspace-specific development commands and current registry-status wording.
 - Clarified that no MCP functionality is implemented and removed unused runtime dependencies and
   the matching CI checkout.
 
